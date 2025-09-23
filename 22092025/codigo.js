@@ -8,3 +8,19 @@ function conmeakm(){
     document.getElementById("rKM").value=km;
 
 }
+function IMC(){
+    pe=parseInt(document.getElementById("peso").value);
+    alt=parseInt(document.getElementById("altu").value);
+
+    altum=alt/100;
+    altur=altum*altum;
+    imcs=pe/altur
+    document.getElementById("rimc").value=imcs;
+}
+function gfh(){
+
+    gra=parseInt(document.getElementById("Cent").value);
+    fare=gra*1.8;
+    faren=fare+32;
+    document.getElementById("rgfa").value=faren;
+}
